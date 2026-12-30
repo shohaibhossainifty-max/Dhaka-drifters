@@ -1,0 +1,21 @@
+# Godot makes these again
+.godot/
+*.translation
+
+# finished games belong under Releases, not in the source code
+*.exe
+*.pck
+*.zip
+DhakaDrifters_Windows/
+
+# test pictures
+game_pictures/
+
+# the licence of this song does not allow sharing the file
+game/audio/race_edm.ogg*
+
+# Windows, editors, secrets
+Thumbs.db
+desktop.ini
+.vscode/
+.env

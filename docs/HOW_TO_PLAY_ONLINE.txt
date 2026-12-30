@@ -1,0 +1,45 @@
+DHAKA DRIFTERS - RACE WITH FRIENDS (2 to 6 players)
+
+There are no computer racers online. 3 players = 3 rickshaws.
+
+ONCE, BEFORE THE FIRST RACE
+
+Everybody
+1. Unzip the whole folder. DhakaDrifters.exe and DhakaDrifters.pck must stay together.
+2. Install Tailscale from https://tailscale.com/download and sign in.
+   Everybody uses his own account. Tailscale is free for personal use.
+
+The host (one of you: best internet and a strong PC)
+3. Open https://login.tailscale.com/admin/machines
+4. Find your PC in the list, click the three dots, choose Share, and copy the link.
+   Allow the link to be used by more than one person, or make one link for each friend.
+5. Send the link only to your friends.
+
+The friends
+6. Open the link and accept it. This lets you reach the host's PC, not each other's.
+
+EVERY TIME YOU PLAY
+
+1. Everybody: check that Tailscale is on, then start DhakaDrifters.exe.
+2. Host: RACE WITH FRIENDS -> type your name -> Host a race.
+   If Windows asks about the firewall, click Allow.
+3. Host: click Copy and send the address to your friends. It starts with 100.
+4. Friends: RACE WITH FRIENDS -> type your name -> type the address -> Join.
+5. Everybody chooses a rider. The host switches Traffic and Fighting on or off.
+6. Host: Start race.
+
+GOOD TO KNOW
+
+- Windows may say "Windows protected your PC", because the game has no paid certificate.
+  Click More info -> Run anyway. Only do this if the file came from your friend directly.
+- If a player leaves, his rickshaw disappears. If the host leaves, the race ends.
+- Esc does not pause an online race.
+- Everybody needs the same version of the game.
+- Slow PC: Settings -> Picture -> Fast.
+
+IT DOES NOT CONNECT?
+
+- Is Tailscale on for both of you? Did the friend accept the host's link?
+- Is the host already in the lobby? Is the lobby full (6)?
+- Did the host allow the game in the Windows firewall? The game uses UDP port 24565.
+- All on the same Wi-Fi: Tailscale is not needed, use the address the game shows.
